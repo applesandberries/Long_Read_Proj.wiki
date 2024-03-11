@@ -1,0 +1,9 @@
+# **Design Doc**
+***
+## Overview
+
+Prokaryotic evolutionary practices make strain identification especially difficult. Horizontal gene transfer allows for the divergence of a sister cell in behavior and genomic makeup. Although it is difficult, it is extremely important. The divergence of a species of bacteria occurs first in divergence at the strain level. Understanding what is a different strain and what is the same is very important for lab practices. In labs analyzing the similarity between differing niches and the interconnectivity of environments is dependent of the interconnectivity of microbial elements. For bacteria species this means understanding the interconnectivity of the family (_Streptococcaceae_), the interconnectivity of the genus (_Streptococcus_), the interconnectivity of the species (_Streptococcus anginosus_), and the interconnectivity on the strain level. Although we have methods of clearly denoting between family, genus, and species, we struggle with the thresholds f strain identification. Currently there are two approaches to strain identification: colony isolation, and genotypic analysis. Colony isolation is adequate for in vitro studies, but in vitro studies generally tend to gene level similarity tools such as ANI and MASH. ANI stands for average nucleotide identity and measures the similarity between the coding regions two sequences. MASH compares k-mers between two sequences, differing from ANI by comparing the entire genome.
+
+Currently, this is compared using.....
+
+Improvements need to be made considering the implementation of this code process with long read sequencing technologies. Because this method relies on the re-assembly the sequences (which is considerably less variable with long read sequencing technology), it needs to generate a new control of self to self comparison. Long read sequencing also allows us to utilize comparison of transposable regions of the genomes.
