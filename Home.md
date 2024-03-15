@@ -14,6 +14,7 @@ Strain identification is key in both medical field (some bacteria have only a fe
 ## Goals
 
 Goals
+
 Our main mission is to allow long read sequences from any bacteria to be compared for same strain identification 
 
 * Generate a soft-coded python and r pipeline for strain comparison - this involves cleaning up original code and transitioning data inbetween two languages
