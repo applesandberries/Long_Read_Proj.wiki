@@ -13,8 +13,6 @@ Strain identification is key in both medical field (some bacteria have only a fe
 
 ## Goals
 
-Goals
-
 Our main mission is to allow long read sequences from any bacteria to be compared for same strain identification 
 
 * Generate a soft-coded python and r pipeline for strain comparison - this involves cleaning up original code and transitioning data inbetween two languages
@@ -25,7 +23,7 @@ Our main mission is to allow long read sequences from any bacteria to be compare
 
 * Create non-biased subsampling of long read sequences to reassemble for theoretical comparison - this will be a huge focus of this project and could be used independently for other projects
 
-Non Goals:
+## Non Goals:
 
 * Genomic analysis and genome quality - we cannot tell you if your reads are good, or what parts of your genome do
 
