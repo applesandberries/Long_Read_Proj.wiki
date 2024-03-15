@@ -32,3 +32,19 @@ Our main mission is to allow long read sequences from any bacteria to be compare
 * Species comparison - we are not advocating that this be applied at a species level 
 
 * NO generalized threshold - the range of same strain identification is based on the strains implemented and should not be applied to any other data
+
+## Proposed Solution:
+
+![image](https://github.com/applesandberries/Long_Read_Proj/assets/151463137/bcce45b2-da52-4615-aa4e-862320cccac8)
+
+## Milestones:
+| Week | Events | Helen | Alexa | Hailey |
+| --- | --- | --- | --- | --- |
+| March 11 | 3/13: Design doc due | Design doc<br>Presentation slides | Design doc<br>Presentation slides | Presentation slides |
+| March 18 | 3/20: Initial group<br>presentation | Sequence assembly<br>Subsampling | Sequence assembly<br>Subsampling | Understand R scripts, work<br>on soft coding R scripts |
+| March 25 | 3/27: Repo check 1 | Subsampling | Subsampling | Try running R scripts with<br>test data |
+| April 1 | 4/3: 5-min progress<br>presentation | Present<br>Stats code development | Stats code development | Stats code development |
+| April 8 | 4/10: Repo check 2 | Troubleshooting | Troubleshooting | Troubleshooting |
+| April 15 | 4/15: 5-min progress<br>presentation | Troubleshooting<br>final assignments | Present<br>Troubleshooting<br>final assignments | Troubleshooting<br>final assignments |
+| April 22 | Final presentation | Present | Present | Present| 
+| May 1 | Final project coe due<br>Final app note due | Final adjustments | Final adjustments | Final adjustments |
