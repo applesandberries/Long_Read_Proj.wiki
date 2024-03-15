@@ -34,6 +34,24 @@ Our main mission is to allow long read sequences from any bacteria to be compare
 * NO generalized threshold - the range of same strain identification is based on the strains implemented and should not be applied to any other data
 
 ## Proposed Solution:
+The pipeline consists of 3 subsections: Assembly/subsampling, strain comparison, and statistical analysis.<br>
+**As of 3/15:** 
+- Need to narrow down subsampling technique as this is the most challenging part of the pipeline
+- Need to meet with Dr. Banerjee to discuss R scripts/statistics
+
+**1.** Assembly and subsampling of long-reads:
+- Assemble input reads
+- Directly subsample reads
+- Reassemble subsample reads
+- Validate subsample to input similarity
+	- if not similar modify subsampling and reassemble
+
+**2.** Strain comparison:
+- Build density plot of self-self strain comparison
+- Compare self-other strains using graphs 
+
+**3.** Statistical analysis:
+- ANI calculations
 
 ![image](https://github.com/applesandberries/Long_Read_Proj/assets/151463137/bcce45b2-da52-4615-aa4e-862320cccac8)
 
