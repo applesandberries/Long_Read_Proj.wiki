@@ -6,4 +6,28 @@ Prokaryotic evolutionary practices make strain identification especially difficu
 
 Currently, this is compared using gene level similarity tools such as ANI and MASH. ANI stands for average nucleotide identity and measures the similarity between the coding regions in two sequences. MASH compares k-mers between two sequences, differing from ANI by comparing the entire genome. Because within each species there is a differing capacity for change, there is no set threshold for strain differentiation across the board. However, we can utilize assembly modeling to generate differing combinations of the same strain. By generation a density plot of these comparisons, the range of similarity that a strain should have to itself is specialized for each species. When we want to identify if something is the same strain, we can compare it to this plot and generate the statistical likelihood that it is the same strain.
 
-Improvements need to be made considering the implementation of this code process with long read sequencing technologies. Because this method relies on the re-assembly the sequences (which is considerably less variable with long read sequencing technology), it needs to generate a new "control" or self to self comparison plot. Long read sequencing also allows us to utilize comparison of transposable regions of the genomes.
+
+## Context
+
+Strain identification is key in both medical field (some bacteria have only a few strains that are highly virulent) and in the research field. Because of this importance, previous researches began to create the pervious method for same strain identification. Improvements need to be made considering the implementation of this code process with long read sequencing technologies. Because this method relies on the re-assembly the sequences (which is considerably less variable with long read sequencing technology), it needs to generate a new "control" or self to self comparison plot. Additionally, the previous method is intended to only run for their files in their circumstances, so this project aims to create a pipeline that allows a variety of utilizations for long read strain identification.
+
+## Goals
+
+Goals
+Our main mission is to allow long read sequences from any bacteria to be compared for same strain identification 
+
+* Generate a soft-coded python and r pipeline for strain comparison - this involves cleaning up original code and transitioning data inbetween two languages
+
+* Statistically announce the likelihood of two strains not being different from one another - there is no way to prove two strains are identical, however we can make an educated assumption
+
+* Assemble long read sequences - parts of this pipeline can be utilized by themselves, including a method for generating assembled long read sequences
+
+* Create non-biased subsampling of long read sequences to reassemble for theoretical comparison - this will be a huge focus of this project and could be used independently for other projects
+
+Non Goals:
+
+* Genomic analysis and genome quality - we cannot tell you if your reads are good, or what parts of your genome do
+
+* Species comparison - we are not advocating that this be applied at a species level 
+
+* NO generalized threshold - the range of same strain identification is based on the strains implemented and should not be applied to any other data
