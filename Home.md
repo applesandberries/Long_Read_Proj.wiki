@@ -60,7 +60,7 @@ The pipeline consists of 3 subsections: Assembly/subsampling, strain comparison,
 | --- | --- | --- | --- | --- |
 | March 11 | 3/13: Design doc due | Design doc<br>Presentation slides | Design doc<br>Presentation slides | Presentation slides |
 | March 18 | 3/20: Initial group<br>presentation | Sequence assembly<br>Subsampling | Sequence assembly<br>Subsampling | Understand R scripts, work<br>on soft coding R scripts |
-| March 25 | 3/27: Repo check 1 | Subsampling | Subsampling | Try running R scripts with<br>test data |
+| March 25 | 3/27: Repo check 1 | Try original assembly/Subsampling | work on wiki/readme/Subsampling | Try running R scripts with<br>test data |
 | April 1 | 4/3: 5-min progress<br>presentation | Present<br>Stats code development | Stats code development | Stats code development |
 | April 8 | 4/10: Repo check 2 | Troubleshooting | Troubleshooting | Troubleshooting |
 | April 15 | 4/15: 5-min progress<br>presentation | Troubleshooting<br>final assignments | Present<br>Troubleshooting<br>final assignments | Troubleshooting<br>final assignments |
