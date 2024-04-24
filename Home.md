@@ -35,10 +35,6 @@ Our main mission is to allow long read sequences from any bacteria to be compare
 
 ## Proposed Solution:
 The pipeline consists of 3 subsections: Assembly/subsampling, strain comparison, and statistical analysis.<br>
-**As of 3/27:** 
-- Need to narrow down subsampling technique as this is the most challenging part of the pipeline
-- At recommendation of Dr. Wheeler: trying the original assembly technique provided by Dr. Putonti/Banerjee -> try minimap2/miniasm 
-- Need to meet with Dr. Banerjee to discuss R scripts/statistics
 
 **1.** Assembly and subsampling of long-reads:
 - Assemble input reads
